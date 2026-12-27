@@ -1,0 +1,21 @@
+name: Сообщить об ошибке
+description: Сообщить о воспроизводимой проблеме
+title: "[Ошибка]: "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Что произошло?
+      description: Не прикладывайте банковские выписки, пароли и персональные данные.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия приложения
