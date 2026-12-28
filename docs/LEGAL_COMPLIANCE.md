@@ -132,6 +132,9 @@
 - [152-ФЗ, статья 18.1 — меры оператора и политика обработки](https://www.consultant.ru/document/cons_doc_LAW_61801/eeeebe22bf738fd65bb66b95cc278911ae2525ee/).
 - [Федеральный закон № 38-ФЗ «О рекламе», статья 18.1](https://www.consultant.ru/document/cons_doc_LAW_58968/2c4537e4796f6ff8b2736ed1b0d4fef08e14458e/).
 
+Открытое ПО и лицензирование:
+- [Open Source Initiative: Open Source Definition](https://opensource.org/osd) — в частности, критерий 6 запрещает ограничивать использование по направлениям деятельности, включая коммерческое.
+
 Международная охрана:
 - [ВОИС: основные положения Бернской конвенции](https://www.wipo.int/ru/web/treaties/ip/berne/summary_berne).
 - [ВОИС: вопросы и ответы об авторском праве](https://www.wipo.int/ru/web/copyright/faq-copyright).
